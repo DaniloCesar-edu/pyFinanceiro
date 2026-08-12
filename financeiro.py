@@ -4,7 +4,7 @@ import pandas as pd
 
 
 # ler o arquivo
-dados_financeiros = pd.read_csv('pyFinanceiro\dados_financeiros.csv')
+dados_financeiros = pd.read_csv('dados_financeiros.csv')
 # print(dados_financeiros.head())
 
 # calcular o número de meses únicos

@@ -1,0 +1,8 @@
+Análise Financeira
+----------------------------
+Total de meses: 86
+total: $38,382,578.00
+Média: $446,309.05
+Variação média: $-2,315.12
+Maior aumento nos lucros: Feb-2012 ($1,926,159.00)
+Maior diminuição nos lucros: Sep-2013 ($-2,196,167.00)
